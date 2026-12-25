@@ -541,3 +541,14 @@ Owner: "let 2.2 be as is for now, go with next remaining work". Next in the sugg
   The earlier LLM measurements (latency, tokens, second-opinion accuracy 0.957) were made with the
   Antigravity CLI and are labelled as such in the README and REMAINING_WORK until re-measured.
 - Tests: 73 passed.
+
+### 2026-12-25 — Put on GitHub (owner request: "commit this to github")
+
+- Git repo initialised on `main`; one initial commit (152 files, about 2 MB), pushed to
+  https://github.com/RadishDankish/stock-analyser.
+- **Decision: the repo is private.** **Reason:** it is the least exposing default and easy to change. Also,
+  `evaluation/labels/` contains FNSPID headlines (CC BY-NC 4.0), which is fine to keep in a private repo but
+  worth a thought before making it public. The owner can switch it with `gh repo edit --visibility public`.
+- **Not committed (by `.gitignore`):** downloaded data (`data/downloads/`, `data/external/`), ML checkpoints
+  (`data/models/`), the SQLite database, `.cache/`, `backups/`, `node_modules/`, `frontend/dist/`, `.env`.
+  A scan for API-key patterns found nothing in the committed files.
