@@ -552,3 +552,5 @@ Owner: "let 2.2 be as is for now, go with next remaining work". Next in the sugg
 - **Not committed (by `.gitignore`):** downloaded data (`data/downloads/`, `data/external/`), ML checkpoints
   (`data/models/`), the SQLite database, `.cache/`, `backups/`, `node_modules/`, `frontend/dist/`, `.env`.
   A scan for API-key patterns found nothing in the committed files.
+- **2026-12-25, later:** the owner first said "Keep it private", then "ok make it public". The repo is now
+  **public**. It still includes the short FNSPID headlines in `evaluation/labels/` (CC BY-NC 4.0, non-commercial).
