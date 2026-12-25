@@ -1,0 +1,857 @@
+{
+  "strategies": {
+    "buy_rated (full)": {
+      "strategy": "buy_rated",
+      "start": "2019-06-28",
+      "end": "2025-07-03",
+      "years": 6.02,
+      "total_return": 5.3868,
+      "cagr": 0.3611,
+      "volatility": 0.3164,
+      "sharpe": 0.994,
+      "max_drawdown": -0.4725,
+      "risk_free_rate": 0.045,
+      "turnover_total": 4.958,
+      "cost_bps": 10.0,
+      "periods": [
+        {
+          "rebalance": "2019-06-28",
+          "holdings": [
+            "AAPL",
+            "AMZN",
+            "AVGO",
+            "META",
+            "MSFT"
+          ],
+          "turnover": 1.0,
+          "period_return": 0.167477
+        },
+        {
+          "rebalance": "2019-12-31",
+          "holdings": [
+            "AAPL",
+            "AMZN",
+            "GOOGL",
+            "META",
+            "MSFT"
+          ],
+          "turnover": 0.5013,
+          "period_return": 0.197915
+        },
+        {
+          "rebalance": "2020-06-28",
+          "holdings": [
+            "AAPL",
+            "AMD",
+            "AMZN",
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA"
+          ],
+          "turnover": 0.75,
+          "period_return": 0.388957
+        },
+        {
+          "rebalance": "2020-12-31",
+          "holdings": [
+            "AAPL",
+            "AMD",
+            "AMZN",
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA"
+          ],
+          "turnover": 0.1183,
+          "period_return": 0.19605
+        },
+        {
+          "rebalance": "2021-06-28",
+          "holdings": [
+            "AAPL",
+            "AMD",
+            "AMZN",
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA"
+          ],
+          "turnover": 0.1383,
+          "period_return": 0.278133
+        },
+        {
+          "rebalance": "2021-12-31",
+          "holdings": [
+            "AAPL",
+            "AMD",
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA",
+            "TSLA"
+          ],
+          "turnover": 0.3381,
+          "period_return": -0.335134
+        },
+        {
+          "rebalance": "2022-06-28",
+          "holdings": [
+            "AAPL",
+            "AMD",
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA",
+            "TSLA"
+          ],
+          "turnover": 0.1565,
+          "period_return": -0.148587
+        },
+        {
+          "rebalance": "2022-12-31",
+          "holdings": [
+            "AAPL",
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "TSLA"
+          ],
+          "turnover": 0.5057,
+          "period_return": 0.702736
+        },
+        {
+          "rebalance": "2023-06-28",
+          "holdings": [
+            "AAPL",
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "TSLA"
+          ],
+          "turnover": 0.2047,
+          "period_return": 0.141134
+        },
+        {
+          "rebalance": "2023-12-31",
+          "holdings": [
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA"
+          ],
+          "turnover": 0.5812,
+          "period_return": 0.573964
+        },
+        {
+          "rebalance": "2024-06-28",
+          "holdings": [
+            "AAPL",
+            "AMZN",
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA"
+          ],
+          "turnover": 0.5714,
+          "period_return": 0.145497
+        },
+        {
+          "rebalance": "2024-12-31",
+          "holdings": [
+            "AAPL",
+            "AMZN",
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA"
+          ],
+          "turnover": 0.0926,
+          "period_return": 0.088846
+        }
+      ],
+      "excess_cagr_vs_spy": 0.2095,
+      "tracking_error": 0.1768,
+      "information_ratio": 1.109
+    },
+    "universe_ew": {
+      "strategy": "universe_ew",
+      "start": "2019-06-28",
+      "end": "2025-07-03",
+      "years": 6.02,
+      "total_return": 7.2597,
+      "cagr": 0.4205,
+      "volatility": 0.312,
+      "sharpe": 1.141,
+      "max_drawdown": -0.4364,
+      "risk_free_rate": 0.045,
+      "turnover_total": 3.0213,
+      "cost_bps": 10.0,
+      "periods": [
+        {
+          "rebalance": "2019-06-28",
+          "holdings": [
+            "AAPL",
+            "AMD",
+            "AMZN",
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA",
+            "TSLA",
+            "WMT"
+          ],
+          "turnover": 1.0,
+          "period_return": 0.297739
+        },
+        {
+          "rebalance": "2019-12-31",
+          "holdings": [
+            "AAPL",
+            "AMD",
+            "AMZN",
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA",
+            "TSLA",
+            "WMT"
+          ],
+          "turnover": 0.1726,
+          "period_return": 0.293811
+        },
+        {
+          "rebalance": "2020-06-28",
+          "holdings": [
+            "AAPL",
+            "AMD",
+            "AMZN",
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA",
+            "TSLA",
+            "WMT"
+          ],
+          "turnover": 0.2208,
+          "period_return": 0.60158
+        },
+        {
+          "rebalance": "2020-12-31",
+          "holdings": [
+            "AAPL",
+            "AMD",
+            "AMZN",
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA",
+            "TSLA",
+            "WMT"
+          ],
+          "turnover": 0.2877,
+          "period_return": 0.151019
+        },
+        {
+          "rebalance": "2021-06-28",
+          "holdings": [
+            "AAPL",
+            "AMD",
+            "AMZN",
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA",
+            "TSLA",
+            "WMT"
+          ],
+          "turnover": 0.1462,
+          "period_return": 0.281528
+        },
+        {
+          "rebalance": "2021-12-31",
+          "holdings": [
+            "AAPL",
+            "AMD",
+            "AMZN",
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA",
+            "TSLA",
+            "WMT"
+          ],
+          "turnover": 0.156,
+          "period_return": -0.318477
+        },
+        {
+          "rebalance": "2022-06-28",
+          "holdings": [
+            "AAPL",
+            "AMD",
+            "AMZN",
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA",
+            "TSLA",
+            "WMT"
+          ],
+          "turnover": 0.1527,
+          "period_return": -0.123844
+        },
+        {
+          "rebalance": "2022-12-31",
+          "holdings": [
+            "AAPL",
+            "AMD",
+            "AMZN",
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA",
+            "TSLA",
+            "WMT"
+          ],
+          "turnover": 0.1668,
+          "period_return": 0.737201
+        },
+        {
+          "rebalance": "2023-06-28",
+          "holdings": [
+            "AAPL",
+            "AMD",
+            "AMZN",
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA",
+            "TSLA",
+            "WMT"
+          ],
+          "turnover": 0.2364,
+          "period_return": 0.158924
+        },
+        {
+          "rebalance": "2023-12-31",
+          "holdings": [
+            "AAPL",
+            "AMD",
+            "AMZN",
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA",
+            "TSLA",
+            "WMT"
+          ],
+          "turnover": 0.0862,
+          "period_return": 0.343266
+        },
+        {
+          "rebalance": "2024-06-28",
+          "holdings": [
+            "AAPL",
+            "AMD",
+            "AMZN",
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA",
+            "TSLA",
+            "WMT"
+          ],
+          "turnover": 0.1998,
+          "period_return": 0.21451
+        },
+        {
+          "rebalance": "2024-12-31",
+          "holdings": [
+            "AAPL",
+            "AMD",
+            "AMZN",
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA",
+            "TSLA",
+            "WMT"
+          ],
+          "turnover": 0.1961,
+          "period_return": 0.063882
+        }
+      ],
+      "excess_cagr_vs_spy": 0.2689,
+      "tracking_error": 0.1677,
+      "information_ratio": 1.418
+    },
+    "spy": {
+      "strategy": "spy",
+      "start": "2019-06-28",
+      "end": "2025-07-03",
+      "years": 6.02,
+      "total_return": 1.3379,
+      "cagr": 0.1516,
+      "volatility": 0.208,
+      "sharpe": 0.569,
+      "max_drawdown": -0.3372,
+      "risk_free_rate": 0.045,
+      "turnover_total": 1.0,
+      "cost_bps": 10.0,
+      "periods": [
+        {
+          "rebalance": "2019-06-28",
+          "holdings": [
+            "SPY"
+          ],
+          "turnover": 1.0,
+          "period_return": 0.108997
+        },
+        {
+          "rebalance": "2019-12-31",
+          "holdings": [
+            "SPY"
+          ],
+          "turnover": 0.0,
+          "period_return": -0.058154
+        },
+        {
+          "rebalance": "2020-06-28",
+          "holdings": [
+            "SPY"
+          ],
+          "turnover": 0.0,
+          "period_return": 0.25638
+        },
+        {
+          "rebalance": "2020-12-31",
+          "holdings": [
+            "SPY"
+          ],
+          "turnover": 0.0,
+          "period_return": 0.150832
+        },
+        {
+          "rebalance": "2021-06-28",
+          "holdings": [
+            "SPY"
+          ],
+          "turnover": 0.0,
+          "period_return": 0.118571
+        },
+        {
+          "rebalance": "2021-12-31",
+          "holdings": [
+            "SPY"
+          ],
+          "turnover": 0.0,
+          "period_return": -0.192601
+        },
+        {
+          "rebalance": "2022-06-28",
+          "holdings": [
+            "SPY"
+          ],
+          "turnover": 0.0,
+          "period_return": 0.013436
+        },
+        {
+          "rebalance": "2022-12-31",
+          "holdings": [
+            "SPY"
+          ],
+          "turnover": 0.0,
+          "period_return": 0.149708
+        },
+        {
+          "rebalance": "2023-06-28",
+          "holdings": [
+            "SPY"
+          ],
+          "turnover": 0.0,
+          "period_return": 0.09746
+        },
+        {
+          "rebalance": "2023-12-31",
+          "holdings": [
+            "SPY"
+          ],
+          "turnover": 0.0,
+          "period_return": 0.152242
+        },
+        {
+          "rebalance": "2024-06-28",
+          "holdings": [
+            "SPY"
+          ],
+          "turnover": 0.0,
+          "period_return": 0.083856
+        },
+        {
+          "rebalance": "2024-12-31",
+          "holdings": [
+            "SPY"
+          ],
+          "turnover": 0.0,
+          "period_return": 0.073361
+        }
+      ],
+      "excess_cagr_vs_spy": 0.0,
+      "tracking_error": 0.0,
+      "information_ratio": null
+    },
+    "hold_rated": {
+      "strategy": "hold_rated",
+      "start": "2019-06-28",
+      "end": "2025-07-03",
+      "years": 6.02,
+      "total_return": 14.146,
+      "cagr": 0.5712,
+      "volatility": 0.3686,
+      "sharpe": 1.293,
+      "max_drawdown": -0.3913,
+      "risk_free_rate": 0.045,
+      "turnover_total": 8.2891,
+      "cost_bps": 10.0,
+      "periods": [
+        {
+          "rebalance": "2019-06-28",
+          "holdings": [
+            "AMD",
+            "GOOGL",
+            "NVDA",
+            "TSLA",
+            "WMT"
+          ],
+          "turnover": 1.0,
+          "period_return": 0.428001
+        },
+        {
+          "rebalance": "2019-12-31",
+          "holdings": [
+            "AMD",
+            "AVGO",
+            "NVDA",
+            "TSLA",
+            "WMT"
+          ],
+          "turnover": 0.4959,
+          "period_return": 0.389707
+        },
+        {
+          "rebalance": "2020-06-28",
+          "holdings": [
+            "TSLA",
+            "WMT"
+          ],
+          "turnover": 1.0505,
+          "period_return": 1.452073
+        },
+        {
+          "rebalance": "2020-12-31",
+          "holdings": [
+            "TSLA",
+            "WMT"
+          ],
+          "turnover": 0.4993,
+          "period_return": -0.029106
+        },
+        {
+          "rebalance": "2021-06-28",
+          "holdings": [
+            "TSLA",
+            "WMT"
+          ],
+          "turnover": 0.0052,
+          "period_return": 0.29511
+        },
+        {
+          "rebalance": "2021-12-31",
+          "holdings": [
+            "AMZN",
+            "WMT"
+          ],
+          "turnover": 1.1848,
+          "period_return": -0.251849
+        },
+        {
+          "rebalance": "2022-06-28",
+          "holdings": [
+            "AMZN",
+            "WMT"
+          ],
+          "turnover": 0.1389,
+          "period_return": -0.024872
+        },
+        {
+          "rebalance": "2022-12-31",
+          "holdings": [
+            "AMD",
+            "NVDA",
+            "WMT"
+          ],
+          "turnover": 1.3333,
+          "period_return": 0.873136
+        },
+        {
+          "rebalance": "2023-06-28",
+          "holdings": [
+            "AMD",
+            "AMZN",
+            "NVDA",
+            "WMT"
+          ],
+          "turnover": 0.607,
+          "period_return": 0.185609
+        },
+        {
+          "rebalance": "2023-12-31",
+          "holdings": [
+            "AAPL",
+            "AMD",
+            "AMZN",
+            "TSLA",
+            "WMT"
+          ],
+          "turnover": 0.8,
+          "period_return": 0.112567
+        },
+        {
+          "rebalance": "2024-06-28",
+          "holdings": [
+            "AMD",
+            "TSLA",
+            "WMT"
+          ],
+          "turnover": 0.8516,
+          "period_return": 0.37554
+        },
+        {
+          "rebalance": "2024-12-31",
+          "holdings": [
+            "AMD",
+            "TSLA",
+            "WMT"
+          ],
+          "turnover": 0.3224,
+          "period_return": 0.005632
+        }
+      ],
+      "excess_cagr_vs_spy": 0.4196,
+      "tracking_error": 0.2691,
+      "information_ratio": 1.331
+    },
+    "buy_rated (llm)": {
+      "strategy": "buy_rated",
+      "start": "2019-06-28",
+      "end": "2025-07-03",
+      "years": 6.02,
+      "total_return": 5.1163,
+      "cagr": 0.3513,
+      "volatility": 0.3394,
+      "sharpe": 0.928,
+      "max_drawdown": -0.5229,
+      "risk_free_rate": 0.045,
+      "turnover_total": 7.2567,
+      "cost_bps": 10.0,
+      "periods": [
+        {
+          "rebalance": "2019-06-28",
+          "holdings": [
+            "AVGO",
+            "META",
+            "MSFT"
+          ],
+          "turnover": 1.0,
+          "period_return": 0.122592
+        },
+        {
+          "rebalance": "2019-12-31",
+          "holdings": [
+            "AVGO",
+            "META",
+            "MSFT"
+          ],
+          "turnover": 0.0372,
+          "period_return": 0.101361
+        },
+        {
+          "rebalance": "2020-06-28",
+          "holdings": [
+            "META",
+            "MSFT",
+            "NVDA"
+          ],
+          "turnover": 0.6961,
+          "period_return": 0.276535
+        },
+        {
+          "rebalance": "2020-12-31",
+          "holdings": [
+            "META",
+            "MSFT",
+            "NVDA"
+          ],
+          "turnover": 0.0785,
+          "period_return": 0.349134
+        },
+        {
+          "rebalance": "2021-06-28",
+          "holdings": [
+            "AAPL",
+            "AMD",
+            "AVGO",
+            "META",
+            "MSFT",
+            "NVDA"
+          ],
+          "turnover": 1.0,
+          "period_return": 0.345792
+        },
+        {
+          "rebalance": "2021-12-31",
+          "holdings": [
+            "AAPL",
+            "AMD",
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA"
+          ],
+          "turnover": 0.3372,
+          "period_return": -0.334508
+        },
+        {
+          "rebalance": "2022-06-28",
+          "holdings": [
+            "META",
+            "MSFT",
+            "NVDA"
+          ],
+          "turnover": 1.2327,
+          "period_return": -0.13216
+        },
+        {
+          "rebalance": "2022-12-31",
+          "holdings": [
+            "AVGO",
+            "MSFT"
+          ],
+          "turnover": 1.2782,
+          "period_return": 0.471295
+        },
+        {
+          "rebalance": "2023-06-28",
+          "holdings": [
+            "AVGO",
+            "MSFT"
+          ],
+          "turnover": 0.0437,
+          "period_return": 0.226998
+        },
+        {
+          "rebalance": "2023-12-31",
+          "holdings": [
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA"
+          ],
+          "turnover": 1.2,
+          "period_return": 0.573964
+        },
+        {
+          "rebalance": "2024-06-28",
+          "holdings": [
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA"
+          ],
+          "turnover": 0.2341,
+          "period_return": 0.138313
+        },
+        {
+          "rebalance": "2024-12-31",
+          "holdings": [
+            "AVGO",
+            "GOOGL",
+            "META",
+            "MSFT",
+            "NVDA"
+          ],
+          "turnover": 0.1192,
+          "period_return": 0.149755
+        }
+      ],
+      "excess_cagr_vs_spy": 0.1997,
+      "tracking_error": 0.1994,
+      "information_ratio": 0.986
+    }
+  },
+  "cost_bps": 10.0,
+  "files": [
+    "reports/benchmark_real_2026-11-28_full.json",
+    "reports/benchmark_real_2026-11-28_llm.json"
+  ],
+  "rebalance_dates": [
+    "2019-06-28",
+    "2019-12-31",
+    "2020-06-28",
+    "2020-12-31",
+    "2021-06-28",
+    "2021-12-31",
+    "2022-06-28",
+    "2022-12-31",
+    "2023-06-28",
+    "2023-12-31",
+    "2024-06-28",
+    "2024-12-31"
+  ],
+  "end": "2025-07-05",
+  "vs_universe_ew": {
+    "buy_rated (full)": {
+      "n_periods": 12,
+      "periods_won": 3,
+      "mean_period_difference": -0.0253,
+      "ci95": [
+        -0.0808,
+        0.037
+      ]
+    },
+    "buy_rated (llm)": {
+      "n_periods": 12,
+      "periods_won": 5,
+      "mean_period_difference": -0.0343,
+      "ci95": [
+        -0.1318,
+        0.0598
+      ]
+    }
+  }
+}

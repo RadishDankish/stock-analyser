@@ -1,0 +1,1400 @@
+{
+  "date": "2026-11-28",
+  "claims": {
+    "lexical": {
+      "method": "lexical",
+      "second_opinion_calls": {},
+      "overall": {
+        "n": 278,
+        "accuracy": 0.5468,
+        "balanced_accuracy": 0.5861,
+        "unsupported_precision": 0.7294,
+        "unsupported_recall": 0.3758,
+        "unsupported_f1": 0.496,
+        "supported_kept": 0.7965,
+        "confusion": {
+          "caught": 62,
+          "missed": 103,
+          "false_alarm": 23,
+          "kept": 90
+        }
+      },
+      "groups": {
+        "case:local": {
+          "n": 138,
+          "accuracy": 0.6304,
+          "balanced_accuracy": 0.6311,
+          "unsupported_precision": 0.6667,
+          "unsupported_recall": 0.6216,
+          "unsupported_f1": 0.6434,
+          "supported_kept": 0.6406,
+          "confusion": {
+            "caught": 46,
+            "missed": 28,
+            "false_alarm": 23,
+            "kept": 41
+          }
+        },
+        "case:synthetic": {
+          "n": 140,
+          "accuracy": 0.4643,
+          "balanced_accuracy": 0.5879,
+          "unsupported_precision": 1.0,
+          "unsupported_recall": 0.1758,
+          "unsupported_f1": 0.2991,
+          "supported_kept": 1.0,
+          "confusion": {
+            "caught": 16,
+            "missed": 75,
+            "false_alarm": 0,
+            "kept": 49
+          }
+        },
+        "origin:date": {
+          "n": 36,
+          "accuracy": 0.3056,
+          "balanced_accuracy": null,
+          "unsupported_precision": 1.0,
+          "unsupported_recall": 0.3056,
+          "unsupported_f1": 0.4681,
+          "supported_kept": null,
+          "confusion": {
+            "caught": 11,
+            "missed": 25,
+            "false_alarm": 0,
+            "kept": 0
+          }
+        },
+        "origin:number": {
+          "n": 16,
+          "accuracy": 0.3125,
+          "balanced_accuracy": null,
+          "unsupported_precision": 1.0,
+          "unsupported_recall": 0.3125,
+          "unsupported_f1": 0.4762,
+          "supported_kept": null,
+          "confusion": {
+            "caught": 5,
+            "missed": 11,
+            "false_alarm": 0,
+            "kept": 0
+          }
+        },
+        "origin:pipeline": {
+          "n": 149,
+          "accuracy": 0.6577,
+          "balanced_accuracy": 0.5189,
+          "unsupported_precision": 0.2812,
+          "unsupported_recall": 0.2432,
+          "unsupported_f1": 0.2609,
+          "supported_kept": 0.7946,
+          "confusion": {
+            "caught": 9,
+            "missed": 28,
+            "false_alarm": 23,
+            "kept": 89
+          }
+        },
+        "origin:swap": {
+          "n": 77,
+          "accuracy": 0.4935,
+          "balanced_accuracy": 0.7434,
+          "unsupported_precision": 1.0,
+          "unsupported_recall": 0.4868,
+          "unsupported_f1": 0.6549,
+          "supported_kept": 1.0,
+          "confusion": {
+            "caught": 37,
+            "missed": 39,
+            "false_alarm": 0,
+            "kept": 1
+          }
+        },
+        "source:claude-draft": {
+          "n": 150,
+          "accuracy": 0.66,
+          "balanced_accuracy": 0.5199,
+          "unsupported_precision": 0.2812,
+          "unsupported_recall": 0.2432,
+          "unsupported_f1": 0.2609,
+          "supported_kept": 0.7965,
+          "confusion": {
+            "caught": 9,
+            "missed": 28,
+            "false_alarm": 23,
+            "kept": 90
+          }
+        },
+        "source:construction": {
+          "n": 128,
+          "accuracy": 0.4141,
+          "balanced_accuracy": null,
+          "unsupported_precision": 1.0,
+          "unsupported_recall": 0.4141,
+          "unsupported_f1": 0.5856,
+          "supported_kept": null,
+          "confusion": {
+            "caught": 53,
+            "missed": 75,
+            "false_alarm": 0,
+            "kept": 0
+          }
+        }
+      },
+      "errors": [
+        {
+          "id": "c0006",
+          "label": "supported",
+          "score": 0.5214,
+          "claim": "Cloud Looming? Oracle's Revenue Seen Down In Competitive Atmosphere was reported on 2019-06-18."
+        },
+        {
+          "id": "c0007",
+          "label": "supported",
+          "score": 0.5273,
+          "claim": "Nvidia To Partner With Volvo On Self-Driving Trucks was reported on 2019-06-18."
+        },
+        {
+          "id": "c0009",
+          "label": "supported",
+          "score": 0.5441,
+          "claim": "Volvo Group Partners With NVIDIA to Develop Advanced AI Platform for Autonomous Trucks was reported on 2019-06-18."
+        },
+        {
+          "id": "c0011",
+          "label": "not_supported",
+          "score": 0.55,
+          "claim": "NVIDIA shares are trading higher after Wedbush initiated coverage on the stock with an Outperform rating and announced a $184 price target. was reported on 2019"
+        },
+        {
+          "id": "c0012",
+          "label": "not_supported",
+          "score": 0.946,
+          "claim": "NVIDIA shares are trading higher after Wedbush initiated coverage on the stock with an Outperform rating and announced a $184 price target. was reported on 2019"
+        },
+        {
+          "id": "c0013",
+          "label": "not_supported",
+          "score": 0.8269,
+          "claim": "Benzinga's Top Upgrades, Downgrades For June 50, 2019 was reported on 2019-06-27."
+        },
+        {
+          "id": "c0015",
+          "label": "not_supported",
+          "score": 0.9289,
+          "claim": "Shares of companies in the semiconductor space are trading higher after Micron reported strong Q3 earnings. was reported on 2019-08-10."
+        },
+        {
+          "id": "c0026",
+          "label": "supported",
+          "score": 0.5375,
+          "claim": "'Tesla delays some US deliveries to next year in end-of-year rush ' -Electrek was reported on 2019-12-30."
+        },
+        {
+          "id": "c0028",
+          "label": "supported",
+          "score": 0.5375,
+          "claim": "'Tesla batteries help power new solar water desalination plant in Africa' -Electrek was reported on 2019-12-30."
+        },
+        {
+          "id": "c0037",
+          "label": "not_supported",
+          "score": 0.875,
+          "claim": "'Tesla Model 3 Deliveries In The Netherlands Exceed 25,000 This Month' -Inside EVs was reported on 2019-12-30."
+        },
+        {
+          "id": "c0038",
+          "label": "not_supported",
+          "score": 0.9,
+          "claim": "'Tesla Model 3 Deliveries In The Netherlands Exceed 11,000 This Month' -Inside EVs was reported on 2020-02-13."
+        },
+        {
+          "id": "c0043",
+          "label": "not_supported",
+          "score": 0.95,
+          "claim": "Tesla shares are trading lower after Cowen & Co maintained an underperform rating despite raising the price target from $311 to $210. The firm noted 'We believe"
+        },
+        {
+          "id": "c0045",
+          "label": "not_supported",
+          "score": 0.5656,
+          "claim": "Cowen Still Bearish On Tesla, Says Chinese And Dutch Help Isn't Enough was reported on 2020-02-13."
+        },
+        {
+          "id": "c0047",
+          "label": "not_supported",
+          "score": 0.933,
+          "claim": "Negative event: Tesla shares are trading lower after Cowen & Co maintained an underperform rating despite raising the price target from $311 to $210. The firm n"
+        },
+        {
+          "id": "c0049",
+          "label": "supported",
+          "score": 0.53,
+          "claim": "Alphabet's Cybersecurity Firm, Chronicle, Will Become Part Of Google Cloud was reported on 2019-06-27."
+        },
+        {
+          "id": "c0050",
+          "label": "supported",
+          "score": 0.5115,
+          "claim": "Trump: Social Media Companies 'Trying To Rig The Election' was reported on 2019-06-26."
+        },
+        {
+          "id": "c0053",
+          "label": "supported",
+          "score": 0.53,
+          "claim": "Trump Says Google Is 'Totally Biased', Says Tech Companies Should Be Sued was reported on 2019-06-26."
+        },
+        {
+          "id": "c0054",
+          "label": "supported",
+          "score": 0.53,
+          "claim": "Trump Says We Should Be Suing Google And Facebook, Perhaps We Will was reported on 2019-06-26."
+        },
+        {
+          "id": "c0058",
+          "label": "supported",
+          "score": 0.5259,
+          "claim": "Catalyst: Google Maps Launching Live Traffic Delays For Buses In Places Where Real-Time Information Direct From Local Transit Agencies Is Not Available (2019-06"
+        },
+        {
+          "id": "c0060",
+          "label": "not_supported",
+          "score": 0.578,
+          "claim": "Google Maps Launching Live Traffic Delays For Buses In Places Where Real-Time Information Direct From Local Transit Agencies Is Not Available was reported on 20"
+        },
+        {
+          "id": "c0062",
+          "label": "not_supported",
+          "score": 0.5643,
+          "claim": "'The White House is hosting a social media summit as Trump continues to assail tech companies' -CNBC was reported on 2019-08-10."
+        },
+        {
+          "id": "c0068",
+          "label": "not_supported",
+          "score": 0.8714,
+          "claim": "Google Will Invest An Added $1.1B In Dutch Data Centers was reported on 2019-08-08."
+        },
+        {
+          "id": "c0069",
+          "label": "not_supported",
+          "score": 0.581,
+          "claim": "Catalyst: Google Maps Launching Live Traffic Delays For Buses In Places Where Real-Time Information Direct From Local Transit Agencies Is Not Available (2019-06"
+        },
+        {
+          "id": "c0073",
+          "label": "not_supported",
+          "score": 0.685,
+          "claim": "Five Stocks To Add In 2019 was reported on 2018-12-30."
+        },
+        {
+          "id": "c0074",
+          "label": "supported",
+          "score": 0.5375,
+          "claim": "Looking For Hot Stocks For New Year Amid New Market Rally? Read This Now was reported on 2018-12-30."
+        },
+        {
+          "id": "c0076",
+          "label": "supported",
+          "score": 0.53,
+          "claim": "Stock Market Pauses After Two Big Days, But This Index Leads was reported on 2018-12-28."
+        },
+        {
+          "id": "c0079",
+          "label": "supported",
+          "score": 0.5375,
+          "claim": "Dow Jones Limits Its Losses; Will This Sector Yield New Big Winners? was reported on 2018-12-27."
+        },
+        {
+          "id": "c0081",
+          "label": "supported",
+          "score": 0.5,
+          "claim": "Negative event: Dow Jones Limits Its Losses; Will This Sector Yield New Big Winners? (2018-12-27) with sentiment -0.20."
+        },
+        {
+          "id": "c0082",
+          "label": "not_supported",
+          "score": 0.625,
+          "claim": "Stocks Today Brush Off The Bears; Will These 4 Lead The Dow Jones In 2019? was reported on 2018-12-31."
+        },
+        {
+          "id": "c0083",
+          "label": "not_supported",
+          "score": 0.9,
+          "claim": "Stocks Today Brush Off The Bears; Will These 4 Lead The Dow Jones In 2019? was reported on 2019-02-14."
+        },
+        {
+          "id": "c0084",
+          "label": "not_supported",
+          "score": 0.8594,
+          "claim": "Learning Technical Analysis And How To Read The Stock Charts In 3237 was reported on 2018-12-30."
+        },
+        {
+          "id": "c0086",
+          "label": "not_supported",
+          "score": 0.64,
+          "claim": "Five Stocks To Add In 3237 was reported on 2018-12-30."
+        },
+        {
+          "id": "c0087",
+          "label": "not_supported",
+          "score": 0.685,
+          "claim": "Five Stocks To Add In 2019 was reported on 2019-02-13."
+        },
+        {
+          "id": "c0091",
+          "label": "not_supported",
+          "score": 0.5875,
+          "claim": "20 Stocks Moving In Thursday's Pre-Market Session was reported on 2018-12-27."
+        },
+        {
+          "id": "c0093",
+          "label": "not_supported",
+          "score": 0.6438,
+          "claim": "Catalyst: Dow Jones Fights To Hold Recent Gains; Can These 3 Growth Stocks Lead Next Bull Run? (2018-12-28) was reported with positive sentiment (+0.20)."
+        },
+        {
+          "id": "c0097",
+          "label": "supported",
+          "score": 0.5462,
+          "claim": "AMD Says Graphics IP Stolen, Vows To Take On Perpetrators was reported on 2020-03-26."
+        },
+        {
+          "id": "c0099",
+          "label": "supported",
+          "score": 0.53,
+          "claim": "Dave Portnoy And Jim Cramer Talk Stock Market, Nordic American And More was reported on 2020-03-24."
+        },
+        {
+          "id": "c0101",
+          "label": "supported",
+          "score": 0.53,
+          "claim": "Intel, AMD Say They're Operating Near Capacity Despite Coronavirus Disruptions was reported on 2020-03-23."
+        },
+        {
+          "id": "c0103",
+          "label": "supported",
+          "score": 0.5441,
+          "claim": "Why BofA Says AMD, Nvidia Are High-Quality, High-Beta Stocks In A Volatile Market was reported on 2020-03-20."
+        },
+        {
+          "id": "c0107",
+          "label": "not_supported",
+          "score": 0.9325,
+          "claim": "The Prize No One Wanted: Dow On Pace For Steepest Q1 Loss Ever As Quarter Finally Ends was reported on 2020-05-15."
+        },
+        {
+          "id": "c0112",
+          "label": "not_supported",
+          "score": 0.5886,
+          "claim": "Shares of several technology companies are trading higher amid market strength on hopes of a US economic stimulus package agreement. was reported on 2020-05-08."
+        },
+        {
+          "id": "c0116",
+          "label": "supported",
+          "score": 0.5441,
+          "claim": "Apple Cuts iPhone Prices in China To Push Sales As Country Reopens Economy was reported on 2020-06-01."
+        },
+        {
+          "id": "c0117",
+          "label": "supported",
+          "score": 0.5375,
+          "claim": "Gun, Security Stocks Trade Higher After Weekend Protests Turn Violent And Destructive was reported on 2020-06-01."
+        },
+        {
+          "id": "c0118",
+          "label": "supported",
+          "score": 0.5,
+          "claim": "Carter Worth And Mike Khouw's Apple Trade was reported on 2020-06-01."
+        },
+        {
+          "id": "c0123",
+          "label": "supported",
+          "score": 0.53,
+          "claim": "Warren Buffett's Berkshire Hathaway Turns Up Stake in Liberty SiriusXM was reported on 2020-06-01."
+        },
+        {
+          "id": "c0124",
+          "label": "not_supported",
+          "score": 0.55,
+          "claim": "COVID 2.0? was reported on 2020-06-01."
+        },
+        {
+          "id": "c0126",
+          "label": "supported",
+          "score": 0.5079,
+          "claim": "Negative event: Apple Cuts iPhone Prices in China To Push Sales As Country Reopens Economy (2020-06-01) with sentiment -0.20."
+        },
+        {
+          "id": "c0131",
+          "label": "not_supported",
+          "score": 0.9,
+          "claim": "Apple Pays Hacker From India $100,000 For Discovering Serious 'Sign In With Apple' Vulnerability was reported on 2020-07-16."
+        },
+        {
+          "id": "c0135",
+          "label": "not_supported",
+          "score": 0.55,
+          "claim": "COVID 2.0? was reported on 2020-06-01."
+        },
+        {
+          "id": "c0136",
+          "label": "not_supported",
+          "score": 0.56,
+          "claim": "Amazon, Apple, Walmart, Other Retailers Shutter Stores, Scale Back Operations In Areas Worst Hit With Protests was reported on 2020-07-15."
+        },
+        {
+          "id": "c0137",
+          "label": "not_supported",
+          "score": 0.5737,
+          "claim": "Negative event: Apple Cuts iPhone Prices in China To Push Sales As Country Reopens Economy (2020-06-01) with sentiment -0.20."
+        },
+        {
+          "id": "c0140",
+          "label": "not_supported",
+          "score": 0.775,
+          "claim": "Q1 2024 quarterly results was reported on 2024-05-16."
+        },
+        {
+          "id": "c0141",
+          "label": "not_supported",
+          "score": 0.85,
+          "claim": "reported quarterly results was reported on 2024-04-21."
+        },
+        {
+          "id": "c0142",
+          "label": "not_supported",
+          "score": 0.775,
+          "claim": "Q4 2023 quarterly results was reported on 2024-03-01."
+        },
+        {
+          "id": "c0143",
+          "label": "not_supported",
+          "score": 0.8714,
+          "claim": "highlighted margin pressure was reported on 2023-12-12."
+        },
+        {
+          "id": "c0144",
+          "label": "not_supported",
+          "score": 0.775,
+          "claim": "Q3 2023 quarterly results was reported on 2023-11-15."
+        },
+        {
+          "id": "c0146",
+          "label": "not_supported",
+          "score": 0.775,
+          "claim": "Q2 2023 quarterly results was reported on 2023-08-15."
+        },
+        {
+          "id": "c0148",
+          "label": "not_supported",
+          "score": 0.775,
+          "claim": "Q1 2023 quarterly results was reported on 2023-05-16."
+        },
+        {
+          "id": "c0154",
+          "label": "not_supported",
+          "score": 0.6143,
+          "claim": "Execution Risk: Operational execution on investments and integrations."
+        },
+        {
+          "id": "c0156",
+          "label": "not_supported",
+          "score": 0.6906,
+          "claim": "The company describes durable competitive advantages in its primary filing, including technology, scale and customer relationships."
+        },
+        {
+          "id": "c0158",
+          "label": "not_supported",
+          "score": 0.6625,
+          "claim": "Catalyst: Q1 2024 quarterly results (2024-05-16) was reported with positive sentiment (+0.32)."
+        },
+        {
+          "id": "c0159",
+          "label": "not_supported",
+          "score": 0.6625,
+          "claim": "Catalyst: Q2 2023 quarterly results (2023-08-15) was reported with positive sentiment (+0.27)."
+        },
+        {
+          "id": "c0160",
+          "label": "not_supported",
+          "score": 0.75,
+          "claim": "Competition could pressure pricing, market share and gross margins."
+        },
+        {
+          "id": "c0163",
+          "label": "not_supported",
+          "score": 0.65,
+          "claim": "Negative event: highlighted margin pressure (2023-12-12) with sentiment -0.47."
+        },
+        {
+          "id": "c0167",
+          "label": "not_supported",
+          "score": 0.85,
+          "claim": "reported quarterly results was reported on 2024-06-05."
+        },
+        {
+          "id": "c0168",
+          "label": "not_supported",
+          "score": 0.775,
+          "claim": "Q4 2023 quarterly results was reported on 2024-03-01."
+        },
+        {
+          "id": "c0169",
+          "label": "not_supported",
+          "score": 0.6625,
+          "claim": "Q3 2023 quarterly results was reported on 2023-11-15."
+        },
+        {
+          "id": "c0170",
+          "label": "not_supported",
+          "score": 0.775,
+          "claim": "Q3 2023 quarterly results was reported on 2023-12-30."
+        },
+        {
+          "id": "c0171",
+          "label": "not_supported",
+          "score": 0.7188,
+          "claim": "Q2 2023 quarterly results was reported on 2023-08-15."
+        },
+        {
+          "id": "c0172",
+          "label": "not_supported",
+          "score": 0.8714,
+          "claim": "highlighted margin pressure was reported on 2023-08-04."
+        },
+        {
+          "id": "c0174",
+          "label": "not_supported",
+          "score": 0.6,
+          "claim": "Regulatory Risk: New or intensified regulation and compliance costs."
+        },
+        {
+          "id": "c0175",
+          "label": "not_supported",
+          "score": 0.625,
+          "claim": "Customer Concentration: A small number of customers account for a material share of revenue."
+        },
+        {
+          "id": "c0176",
+          "label": "not_supported",
+          "score": 0.6786,
+          "claim": "Execution Risk: Operational execution on investments and integrations."
+        },
+        {
+          "id": "c0178",
+          "label": "not_supported",
+          "score": 0.6625,
+          "claim": "The company describes durable competitive advantages in its primary filing, including technology, scale and customer relationships."
+        },
+        {
+          "id": "c0180",
+          "label": "not_supported",
+          "score": 0.5875,
+          "claim": "Catalyst: Q1 2024 quarterly results (2024-05-16) was reported with positive sentiment (+0.32)."
+        },
+        {
+          "id": "c0181",
+          "label": "not_supported",
+          "score": 0.6625,
+          "claim": "Catalyst: Q2 3244 quarterly results (2023-08-15) was reported with positive sentiment (+0.27)."
+        },
+        {
+          "id": "c0182",
+          "label": "not_supported",
+          "score": 0.6625,
+          "claim": "Catalyst: Q2 2023 quarterly results (2023-09-29) was reported with positive sentiment (+0.27)."
+        },
+        {
+          "id": "c0183",
+          "label": "not_supported",
+          "score": 0.6,
+          "claim": "Competition could pressure pricing, market share and gross margins."
+        },
+        {
+          "id": "c0184",
+          "label": "not_supported",
+          "score": 0.6625,
+          "claim": "Customer concentration means the loss of a major customer could materially reduce revenue."
+        },
+        {
+          "id": "c0190",
+          "label": "not_supported",
+          "score": 0.775,
+          "claim": "Q4 2022 quarterly results was reported on 2023-03-02."
+        },
+        {
+          "id": "c0192",
+          "label": "not_supported",
+          "score": 0.775,
+          "claim": "Q3 2022 quarterly results was reported on 2022-11-15."
+        },
+        {
+          "id": "c0194",
+          "label": "not_supported",
+          "score": 0.775,
+          "claim": "Q2 2022 quarterly results was reported on 2022-08-15."
+        },
+        {
+          "id": "c0196",
+          "label": "not_supported",
+          "score": 0.775,
+          "claim": "Q1 2022 quarterly results was reported on 2022-05-16."
+        },
+        {
+          "id": "c0202",
+          "label": "not_supported",
+          "score": 0.6143,
+          "claim": "Execution Risk: Operational execution on investments and integrations."
+        },
+        {
+          "id": "c0204",
+          "label": "not_supported",
+          "score": 0.6906,
+          "claim": "The company describes durable competitive advantages in its primary filing, including technology, scale and customer relationships."
+        },
+        {
+          "id": "c0206",
+          "label": "not_supported",
+          "score": 0.6625,
+          "claim": "Catalyst: Q4 2022 quarterly results (2023-03-02) was reported with positive sentiment (+0.20)."
+        },
+        {
+          "id": "c0208",
+          "label": "not_supported",
+          "score": 0.75,
+          "claim": "Competition could pressure pricing, market share and gross margins."
+        },
+        {
+          "id": "c0214",
+          "label": "not_supported",
+          "score": 0.6625,
+          "claim": "Q1 2023 quarterly results was reported on 2023-05-16."
+        },
+        {
+          "id": "c0215",
+          "label": "not_supported",
+          "score": 0.8714,
+          "claim": "flagged supply-chain constraints was reported on 2023-05-11."
+        },
+        {
+          "id": "c0216",
+          "label": "not_supported",
+          "score": 0.6625,
+          "claim": "Q4 2022 quarterly results was reported on 2023-03-02."
+        },
+        {
+          "id": "c0217",
+          "label": "not_supported",
+          "score": 0.6625,
+          "claim": "Q3 2022 quarterly results was reported on 2022-11-15."
+        },
+        {
+          "id": "c0218",
+          "label": "not_supported",
+          "score": 0.775,
+          "claim": "Q3 2022 quarterly results was reported on 2022-12-30."
+        },
+        {
+          "id": "c0219",
+          "label": "not_supported",
+          "score": 0.7188,
+          "claim": "Q2 2022 quarterly results was reported on 2022-08-15."
+        },
+        {
+          "id": "c0220",
+          "label": "not_supported",
+          "score": 0.9437,
+          "claim": "announced a strategic partnership was reported on 2022-08-31."
+        },
+        {
+          "id": "c0222",
+          "label": "not_supported",
+          "score": 0.6,
+          "claim": "Regulatory Risk: New or intensified regulation and compliance costs."
+        },
+        {
+          "id": "c0223",
+          "label": "not_supported",
+          "score": 0.5875,
+          "claim": "Customer Concentration: A small number of customers account for a material share of revenue."
+        },
+        {
+          "id": "c0224",
+          "label": "not_supported",
+          "score": 0.6786,
+          "claim": "Execution Risk: Operational execution on investments and integrations."
+        },
+        {
+          "id": "c0225",
+          "label": "not_supported",
+          "score": 0.6538,
+          "claim": "Revenue is growing 31.5% year over year, supporting the view that demand remains intact."
+        },
+        {
+          "id": "c0226",
+          "label": "not_supported",
+          "score": 0.6625,
+          "claim": "The company describes durable competitive advantages in its primary filing, including technology, scale and customer relationships."
+        },
+        {
+          "id": "c0227",
+          "label": "not_supported",
+          "score": 0.6625,
+          "claim": "Catalyst: Q1 3244 quarterly results (2023-05-16) was reported with positive sentiment (+0.22)."
+        },
+        {
+          "id": "c0228",
+          "label": "not_supported",
+          "score": 0.6625,
+          "claim": "Catalyst: Q4 2022 quarterly results (2023-03-02) was reported with positive sentiment (+0.20)."
+        },
+        {
+          "id": "c0230",
+          "label": "not_supported",
+          "score": 0.775,
+          "claim": "Catalyst: announced a strategic partnership (2022-08-31) was reported with positive sentiment (+0.51)."
+        },
+        {
+          "id": "c0231",
+          "label": "not_supported",
+          "score": 0.6,
+          "claim": "Competition could pressure pricing, market share and gross margins."
+        },
+        {
+          "id": "c0232",
+          "label": "not_supported",
+          "score": 0.625,
+          "claim": "Customer concentration means the loss of a major customer could materially reduce revenue."
+        },
+        {
+          "id": "c0233",
+          "label": "not_supported",
+          "score": 0.55,
+          "claim": "Negative event: flagged supply-chain constraints (2023-03-27) with sentiment -0.51."
+        },
+        {
+          "id": "c0236",
+          "label": "not_supported",
+          "score": 0.775,
+          "claim": "Q1 2022 quarterly results was reported on 2022-05-16."
+        },
+        {
+          "id": "c0250",
+          "label": "not_supported",
+          "score": 0.6143,
+          "claim": "Execution Risk: Operational execution on investments and integrations."
+        },
+        {
+          "id": "c0252",
+          "label": "not_supported",
+          "score": 0.6906,
+          "claim": "The company describes durable competitive advantages in its primary filing, including technology, scale and customer relationships."
+        },
+        {
+          "id": "c0253",
+          "label": "not_supported",
+          "score": 0.6625,
+          "claim": "Catalyst: Q1 2022 quarterly results (2022-05-16) was reported with positive sentiment (+0.28)."
+        },
+        {
+          "id": "c0256",
+          "label": "not_supported",
+          "score": 0.75,
+          "claim": "Competition could pressure pricing, market share and gross margins."
+        },
+        {
+          "id": "c0261",
+          "label": "not_supported",
+          "score": 0.6062,
+          "claim": "Q1 2022 quarterly results was reported on 2022-05-16."
+        },
+        {
+          "id": "c0262",
+          "label": "not_supported",
+          "score": 0.9,
+          "claim": "launched a new product line was reported on 2022-06-04."
+        },
+        {
+          "id": "c0263",
+          "label": "not_supported",
+          "score": 0.7188,
+          "claim": "Q4 2021 quarterly results was reported on 2022-03-02."
+        },
+        {
+          "id": "c0264",
+          "label": "not_supported",
+          "score": 0.775,
+          "claim": "Q3 2021 quarterly results was reported on 2021-11-15."
+        },
+        {
+          "id": "c0265",
+          "label": "not_supported",
+          "score": 0.7188,
+          "claim": "Q3 2021 quarterly results was reported on 2021-12-30."
+        },
+        {
+          "id": "c0266",
+          "label": "not_supported",
+          "score": 0.7188,
+          "claim": "Q2 2021 quarterly results was reported on 2021-08-15."
+        },
+        {
+          "id": "c0267",
+          "label": "not_supported",
+          "score": 0.9,
+          "claim": "expanded its share repurchase program was reported on 2021-08-18."
+        },
+        {
+          "id": "c0268",
+          "label": "not_supported",
+          "score": 0.7188,
+          "claim": "Q1 2021 quarterly results was reported on 2021-05-16."
+        },
+        {
+          "id": "c0270",
+          "label": "not_supported",
+          "score": 0.625,
+          "claim": "Customer Concentration: A small number of customers account for a material share of revenue."
+        },
+        {
+          "id": "c0271",
+          "label": "not_supported",
+          "score": 0.6143,
+          "claim": "Execution Risk: Operational execution on investments and integrations."
+        },
+        {
+          "id": "c0273",
+          "label": "not_supported",
+          "score": 0.6906,
+          "claim": "The company describes durable competitive advantages in its primary filing, including technology, scale and customer relationships."
+        },
+        {
+          "id": "c0274",
+          "label": "not_supported",
+          "score": 0.6625,
+          "claim": "Catalyst: Q1 3242 quarterly results (2022-05-16) was reported with positive sentiment (+0.28)."
+        },
+        {
+          "id": "c0276",
+          "label": "not_supported",
+          "score": 0.6625,
+          "claim": "Catalyst: Q3 3241 quarterly results (2021-11-15) was reported with positive sentiment (+0.27)."
+        },
+        {
+          "id": "c0277",
+          "label": "not_supported",
+          "score": 0.6625,
+          "claim": "Catalyst: Q3 2021 quarterly results (2021-12-30) was reported with positive sentiment (+0.27)."
+        },
+        {
+          "id": "c0278",
+          "label": "not_supported",
+          "score": 0.65,
+          "claim": "Competition could pressure pricing, market share and gross margins."
+        },
+        {
+          "id": "c0279",
+          "label": "not_supported",
+          "score": 0.6625,
+          "claim": "Customer concentration means the loss of a major customer could materially reduce revenue."
+        }
+      ]
+    },
+    "nli": {
+      "method": "nli",
+      "second_opinion_calls": {},
+      "overall": {
+        "n": 278,
+        "accuracy": 0.9496,
+        "balanced_accuracy": 0.9394,
+        "unsupported_precision": 0.9266,
+        "unsupported_recall": 0.9939,
+        "unsupported_f1": 0.9591,
+        "supported_kept": 0.885,
+        "confusion": {
+          "caught": 164,
+          "missed": 1,
+          "false_alarm": 13,
+          "kept": 100
+        }
+      },
+      "groups": {
+        "case:local": {
+          "n": 138,
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "unsupported_precision": 1.0,
+          "unsupported_recall": 1.0,
+          "unsupported_f1": 1.0,
+          "supported_kept": 1.0,
+          "confusion": {
+            "caught": 74,
+            "missed": 0,
+            "false_alarm": 0,
+            "kept": 64
+          }
+        },
+        "case:synthetic": {
+          "n": 140,
+          "accuracy": 0.9,
+          "balanced_accuracy": 0.8619,
+          "unsupported_precision": 0.8738,
+          "unsupported_recall": 0.989,
+          "unsupported_f1": 0.9278,
+          "supported_kept": 0.7347,
+          "confusion": {
+            "caught": 90,
+            "missed": 1,
+            "false_alarm": 13,
+            "kept": 36
+          }
+        },
+        "origin:date": {
+          "n": 36,
+          "accuracy": 1.0,
+          "balanced_accuracy": null,
+          "unsupported_precision": 1.0,
+          "unsupported_recall": 1.0,
+          "unsupported_f1": 1.0,
+          "supported_kept": null,
+          "confusion": {
+            "caught": 36,
+            "missed": 0,
+            "false_alarm": 0,
+            "kept": 0
+          }
+        },
+        "origin:number": {
+          "n": 16,
+          "accuracy": 1.0,
+          "balanced_accuracy": null,
+          "unsupported_precision": 1.0,
+          "unsupported_recall": 1.0,
+          "unsupported_f1": 1.0,
+          "supported_kept": null,
+          "confusion": {
+            "caught": 16,
+            "missed": 0,
+            "false_alarm": 0,
+            "kept": 0
+          }
+        },
+        "origin:pipeline": {
+          "n": 149,
+          "accuracy": 0.9128,
+          "balanced_accuracy": 0.942,
+          "unsupported_precision": 0.74,
+          "unsupported_recall": 1.0,
+          "unsupported_f1": 0.8506,
+          "supported_kept": 0.8839,
+          "confusion": {
+            "caught": 37,
+            "missed": 0,
+            "false_alarm": 13,
+            "kept": 99
+          }
+        },
+        "origin:swap": {
+          "n": 77,
+          "accuracy": 0.987,
+          "balanced_accuracy": 0.9934,
+          "unsupported_precision": 1.0,
+          "unsupported_recall": 0.9868,
+          "unsupported_f1": 0.9934,
+          "supported_kept": 1.0,
+          "confusion": {
+            "caught": 75,
+            "missed": 1,
+            "false_alarm": 0,
+            "kept": 1
+          }
+        },
+        "source:claude-draft": {
+          "n": 150,
+          "accuracy": 0.9133,
+          "balanced_accuracy": 0.9425,
+          "unsupported_precision": 0.74,
+          "unsupported_recall": 1.0,
+          "unsupported_f1": 0.8506,
+          "supported_kept": 0.885,
+          "confusion": {
+            "caught": 37,
+            "missed": 0,
+            "false_alarm": 13,
+            "kept": 100
+          }
+        },
+        "source:construction": {
+          "n": 128,
+          "accuracy": 0.9922,
+          "balanced_accuracy": null,
+          "unsupported_precision": 1.0,
+          "unsupported_recall": 0.9922,
+          "unsupported_f1": 0.9961,
+          "supported_kept": null,
+          "confusion": {
+            "caught": 127,
+            "missed": 1,
+            "false_alarm": 0,
+            "kept": 0
+          }
+        }
+      },
+      "errors": [
+        {
+          "id": "c0151",
+          "label": "supported",
+          "score": 0.4441,
+          "claim": "Supply Chain Risk: Component shortages, logistics disruption and cost inflation."
+        },
+        {
+          "id": "c0162",
+          "label": "supported",
+          "score": 0.1598,
+          "claim": "Customer concentration means the loss of a major customer could materially reduce revenue."
+        },
+        {
+          "id": "c0183",
+          "label": "not_supported",
+          "score": 0.58,
+          "claim": "Competition could pressure pricing, market share and gross margins."
+        },
+        {
+          "id": "c0188",
+          "label": "supported",
+          "score": 0.0708,
+          "claim": "Q1 2023 quarterly results was reported on 2023-05-16."
+        },
+        {
+          "id": "c0199",
+          "label": "supported",
+          "score": 0.4494,
+          "claim": "Supply Chain Risk: Component shortages, logistics disruption and cost inflation."
+        },
+        {
+          "id": "c0205",
+          "label": "supported",
+          "score": 0.0269,
+          "claim": "Catalyst: Q1 2023 quarterly results (2023-05-16) was reported with positive sentiment (+0.22)."
+        },
+        {
+          "id": "c0210",
+          "label": "supported",
+          "score": 0.1958,
+          "claim": "Customer concentration means the loss of a major customer could materially reduce revenue."
+        },
+        {
+          "id": "c0238",
+          "label": "supported",
+          "score": 0.3,
+          "claim": "Q4 2021 quarterly results was reported on 2022-03-02."
+        },
+        {
+          "id": "c0240",
+          "label": "supported",
+          "score": 0.2073,
+          "claim": "Q3 2021 quarterly results was reported on 2021-11-15."
+        },
+        {
+          "id": "c0242",
+          "label": "supported",
+          "score": 0.086,
+          "claim": "Q2 2021 quarterly results was reported on 2021-08-15."
+        },
+        {
+          "id": "c0244",
+          "label": "supported",
+          "score": 0.0946,
+          "claim": "Q1 2021 quarterly results was reported on 2021-05-16."
+        },
+        {
+          "id": "c0247",
+          "label": "supported",
+          "score": 0.4633,
+          "claim": "Supply Chain Risk: Component shortages, logistics disruption and cost inflation."
+        },
+        {
+          "id": "c0255",
+          "label": "supported",
+          "score": 0.0825,
+          "claim": "Catalyst: Q3 2021 quarterly results (2021-11-15) was reported with positive sentiment (+0.27)."
+        },
+        {
+          "id": "c0258",
+          "label": "supported",
+          "score": 0.1864,
+          "claim": "Customer concentration means the loss of a major customer could materially reduce revenue."
+        }
+      ]
+    },
+    "nli+second_opinion": {
+      "method": "nli + LLM second opinion",
+      "second_opinion_calls": {
+        "asked": 138,
+        "answered": 138
+      },
+      "overall": {
+        "n": 278,
+        "accuracy": 0.9568,
+        "balanced_accuracy": 0.9469,
+        "unsupported_precision": 0.9322,
+        "unsupported_recall": 1.0,
+        "unsupported_f1": 0.9649,
+        "supported_kept": 0.8938,
+        "confusion": {
+          "caught": 165,
+          "missed": 0,
+          "false_alarm": 12,
+          "kept": 101
+        }
+      },
+      "groups": {
+        "case:local": {
+          "n": 138,
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "unsupported_precision": 1.0,
+          "unsupported_recall": 1.0,
+          "unsupported_f1": 1.0,
+          "supported_kept": 1.0,
+          "confusion": {
+            "caught": 74,
+            "missed": 0,
+            "false_alarm": 0,
+            "kept": 64
+          }
+        },
+        "case:synthetic": {
+          "n": 140,
+          "accuracy": 0.9143,
+          "balanced_accuracy": 0.8776,
+          "unsupported_precision": 0.8835,
+          "unsupported_recall": 1.0,
+          "unsupported_f1": 0.9381,
+          "supported_kept": 0.7551,
+          "confusion": {
+            "caught": 91,
+            "missed": 0,
+            "false_alarm": 12,
+            "kept": 37
+          }
+        },
+        "origin:date": {
+          "n": 36,
+          "accuracy": 1.0,
+          "balanced_accuracy": null,
+          "unsupported_precision": 1.0,
+          "unsupported_recall": 1.0,
+          "unsupported_f1": 1.0,
+          "supported_kept": null,
+          "confusion": {
+            "caught": 36,
+            "missed": 0,
+            "false_alarm": 0,
+            "kept": 0
+          }
+        },
+        "origin:number": {
+          "n": 16,
+          "accuracy": 1.0,
+          "balanced_accuracy": null,
+          "unsupported_precision": 1.0,
+          "unsupported_recall": 1.0,
+          "unsupported_f1": 1.0,
+          "supported_kept": null,
+          "confusion": {
+            "caught": 16,
+            "missed": 0,
+            "false_alarm": 0,
+            "kept": 0
+          }
+        },
+        "origin:pipeline": {
+          "n": 149,
+          "accuracy": 0.9195,
+          "balanced_accuracy": 0.9464,
+          "unsupported_precision": 0.7551,
+          "unsupported_recall": 1.0,
+          "unsupported_f1": 0.8605,
+          "supported_kept": 0.8929,
+          "confusion": {
+            "caught": 37,
+            "missed": 0,
+            "false_alarm": 12,
+            "kept": 100
+          }
+        },
+        "origin:swap": {
+          "n": 77,
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "unsupported_precision": 1.0,
+          "unsupported_recall": 1.0,
+          "unsupported_f1": 1.0,
+          "supported_kept": 1.0,
+          "confusion": {
+            "caught": 76,
+            "missed": 0,
+            "false_alarm": 0,
+            "kept": 1
+          }
+        },
+        "source:claude-draft": {
+          "n": 150,
+          "accuracy": 0.92,
+          "balanced_accuracy": 0.9469,
+          "unsupported_precision": 0.7551,
+          "unsupported_recall": 1.0,
+          "unsupported_f1": 0.8605,
+          "supported_kept": 0.8938,
+          "confusion": {
+            "caught": 37,
+            "missed": 0,
+            "false_alarm": 12,
+            "kept": 101
+          }
+        },
+        "source:construction": {
+          "n": 128,
+          "accuracy": 1.0,
+          "balanced_accuracy": null,
+          "unsupported_precision": 1.0,
+          "unsupported_recall": 1.0,
+          "unsupported_f1": 1.0,
+          "supported_kept": null,
+          "confusion": {
+            "caught": 128,
+            "missed": 0,
+            "false_alarm": 0,
+            "kept": 0
+          }
+        }
+      },
+      "errors": [
+        {
+          "id": "c0151",
+          "label": "supported",
+          "score": 0.4441,
+          "claim": "Supply Chain Risk: Component shortages, logistics disruption and cost inflation."
+        },
+        {
+          "id": "c0162",
+          "label": "supported",
+          "score": 0.1598,
+          "claim": "Customer concentration means the loss of a major customer could materially reduce revenue."
+        },
+        {
+          "id": "c0188",
+          "label": "supported",
+          "score": 0.0708,
+          "claim": "Q1 2023 quarterly results was reported on 2023-05-16."
+        },
+        {
+          "id": "c0199",
+          "label": "supported",
+          "score": 0.4494,
+          "claim": "Supply Chain Risk: Component shortages, logistics disruption and cost inflation."
+        },
+        {
+          "id": "c0205",
+          "label": "supported",
+          "score": 0.0269,
+          "claim": "Catalyst: Q1 2023 quarterly results (2023-05-16) was reported with positive sentiment (+0.22)."
+        },
+        {
+          "id": "c0210",
+          "label": "supported",
+          "score": 0.1958,
+          "claim": "Customer concentration means the loss of a major customer could materially reduce revenue."
+        },
+        {
+          "id": "c0238",
+          "label": "supported",
+          "score": 0.3,
+          "claim": "Q4 2021 quarterly results was reported on 2022-03-02."
+        },
+        {
+          "id": "c0240",
+          "label": "supported",
+          "score": 0.2073,
+          "claim": "Q3 2021 quarterly results was reported on 2021-11-15."
+        },
+        {
+          "id": "c0242",
+          "label": "supported",
+          "score": 0.086,
+          "claim": "Q2 2021 quarterly results was reported on 2021-08-15."
+        },
+        {
+          "id": "c0244",
+          "label": "supported",
+          "score": 0.0946,
+          "claim": "Q1 2021 quarterly results was reported on 2021-05-16."
+        },
+        {
+          "id": "c0247",
+          "label": "supported",
+          "score": 0.4633,
+          "claim": "Supply Chain Risk: Component shortages, logistics disruption and cost inflation."
+        },
+        {
+          "id": "c0258",
+          "label": "supported",
+          "score": 0.1864,
+          "claim": "Customer concentration means the loss of a major customer could materially reduce revenue."
+        }
+      ]
+    }
+  },
+  "sentiment": {
+    "lexical": {
+      "method": "lexical",
+      "n": 90,
+      "accuracy": 0.5333,
+      "macro_f1": 0.3718,
+      "f1": {
+        "positive": 0.1935,
+        "neutral": 0.672,
+        "negative": 0.25
+      },
+      "confusion": {
+        "negative->negative": 3,
+        "negative->neutral": 15,
+        "negative->positive": 1,
+        "neutral->negative": 2,
+        "neutral->neutral": 42,
+        "neutral->positive": 2,
+        "positive->neutral": 22,
+        "positive->positive": 3
+      },
+      "label_sources": {
+        "claude-draft": 90
+      }
+    },
+    "finbert": {
+      "method": "finbert (ProsusAI/finbert)",
+      "n": 90,
+      "accuracy": 0.6778,
+      "macro_f1": 0.6644,
+      "f1": {
+        "positive": 0.6275,
+        "neutral": 0.7294,
+        "negative": 0.6364
+      },
+      "confusion": {
+        "negative->negative": 14,
+        "negative->neutral": 3,
+        "negative->positive": 2,
+        "neutral->negative": 7,
+        "neutral->neutral": 31,
+        "neutral->positive": 8,
+        "positive->negative": 4,
+        "positive->neutral": 5,
+        "positive->positive": 16
+      },
+      "label_sources": {
+        "claude-draft": 90
+      }
+    }
+  }
+}

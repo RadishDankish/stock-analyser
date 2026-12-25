@@ -1,0 +1,184 @@
+{
+  "source": "local",
+  "n_cases": 120,
+  "rows": [
+    {
+      "variant": "llm",
+      "n_completed": 120,
+      "n_errors": 0,
+      "ratings": {
+        "Hold": 73,
+        "Buy": 47
+      },
+      "factuality": 100.0,
+      "citation": 100.0,
+      "completeness": 84.0416,
+      "reasoning": 75.5167,
+      "consistency": 100.0,
+      "overall": 92.7087,
+      "claim_support_rate": 1.0,
+      "n_calls": 47,
+      "directional_3m": 0.4255,
+      "always_buy_3m": 0.4255,
+      "edge_3m": 0.0,
+      "edge_3m_ci95": [
+        0.0,
+        0.0
+      ],
+      "buy_minus_hold_12m": -0.2012,
+      "buy_minus_hold_12m_ci95": [
+        -0.4999,
+        0.0912
+      ],
+      "mean_confidence": 0.5,
+      "hit_rate_3m": 0.4255,
+      "ece_3m": 0.0745,
+      "brier_3m": 0.25,
+      "brier_constant_3m": 0.244455,
+      "seconds_per_case": 0.5708
+    },
+    {
+      "variant": "rag",
+      "n_completed": 120,
+      "n_errors": 0,
+      "ratings": {
+        "Hold": 73,
+        "Buy": 47
+      },
+      "factuality": 100.0,
+      "citation": 74.375,
+      "completeness": 84.0416,
+      "reasoning": 75.5167,
+      "consistency": 100.0,
+      "overall": 86.3025,
+      "claim_support_rate": 1.0,
+      "n_calls": 47,
+      "directional_3m": 0.4255,
+      "always_buy_3m": 0.4255,
+      "edge_3m": 0.0,
+      "edge_3m_ci95": [
+        0.0,
+        0.0
+      ],
+      "buy_minus_hold_12m": -0.2012,
+      "buy_minus_hold_12m_ci95": [
+        -0.4999,
+        0.0912
+      ],
+      "mean_confidence": 0.6,
+      "hit_rate_3m": 0.4255,
+      "ece_3m": 0.1745,
+      "brier_3m": 0.274894,
+      "brier_constant_3m": 0.244455,
+      "seconds_per_case": 0.6422
+    },
+    {
+      "variant": "multi_agent",
+      "n_completed": 120,
+      "n_errors": 0,
+      "ratings": {
+        "Buy": 81,
+        "Hold": 38,
+        "Sell": 1
+      },
+      "factuality": 96.3756,
+      "citation": 95.0471,
+      "completeness": 80.8342,
+      "reasoning": 98.35,
+      "consistency": 99.75,
+      "overall": 94.444,
+      "claim_support_rate": 0.855,
+      "n_calls": 82,
+      "directional_3m": 0.4878,
+      "always_buy_3m": 0.5,
+      "edge_3m": -0.0122,
+      "edge_3m_ci95": [
+        -0.0375,
+        0.0
+      ],
+      "buy_minus_hold_12m": -0.4054,
+      "buy_minus_hold_12m_ci95": [
+        -0.7521,
+        -0.0604
+      ],
+      "mean_confidence": 0.6,
+      "hit_rate_3m": 0.4878,
+      "ece_3m": 0.112178,
+      "brier_3m": 0.260512,
+      "brier_constant_3m": 0.249851,
+      "seconds_per_case": 0.9042
+    },
+    {
+      "variant": "multi_agent_verification",
+      "n_completed": 120,
+      "n_errors": 0,
+      "ratings": {
+        "Buy": 81,
+        "Hold": 38,
+        "Sell": 1
+      },
+      "factuality": 96.3795,
+      "citation": 95.0589,
+      "completeness": 96.2153,
+      "reasoning": 98.35,
+      "consistency": 99.75,
+      "overall": 96.7565,
+      "claim_support_rate": 0.8551,
+      "n_calls": 82,
+      "directional_3m": 0.4878,
+      "always_buy_3m": 0.5,
+      "edge_3m": -0.0122,
+      "edge_3m_ci95": [
+        -0.0375,
+        0.0
+      ],
+      "buy_minus_hold_12m": -0.4054,
+      "buy_minus_hold_12m_ci95": [
+        -0.7521,
+        -0.0604
+      ],
+      "mean_confidence": 0.6,
+      "hit_rate_3m": 0.4878,
+      "ece_3m": 0.112178,
+      "brier_3m": 0.260512,
+      "brier_constant_3m": 0.249851,
+      "seconds_per_case": 0.7252
+    },
+    {
+      "variant": "full",
+      "n_completed": 120,
+      "n_errors": 0,
+      "ratings": {
+        "Buy": 81,
+        "Hold": 38,
+        "Sell": 1
+      },
+      "factuality": 96.3795,
+      "citation": 95.0589,
+      "completeness": 96.2153,
+      "reasoning": 98.35,
+      "consistency": 99.75,
+      "overall": 96.7565,
+      "claim_support_rate": 0.8551,
+      "n_calls": 82,
+      "directional_3m": 0.4878,
+      "always_buy_3m": 0.5,
+      "edge_3m": -0.0122,
+      "edge_3m_ci95": [
+        -0.0375,
+        0.0
+      ],
+      "buy_minus_hold_12m": -0.4054,
+      "buy_minus_hold_12m_ci95": [
+        -0.7521,
+        -0.0604
+      ],
+      "mean_confidence": 0.6,
+      "hit_rate_3m": 0.4878,
+      "ece_3m": 0.112178,
+      "brier_3m": 0.260512,
+      "brier_constant_3m": 0.249851,
+      "seconds_per_case": 0.6776
+    }
+  ]
+}

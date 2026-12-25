@@ -1,0 +1,81 @@
+{
+  "app_name": "Autonomous Multi-Agent Equity Research & Evaluation System",
+  "version": "1.0.0",
+  "database_path": "data/equity_research.db",
+  "research": {
+    "default_horizon_months": 12,
+    "default_risk_free_rate": 0.045,
+    "max_workers": 4,
+    "max_llm_calls": 40,
+    "news_lookback_days": 180
+  },
+  "data": {
+    "source": "synthetic",
+    "cache_dir": ".cache",
+    "download_dir": "data/downloads",
+    "cache_ttl_hours": 24,
+    "default_lookback_days": 1825,
+    "request_timeout_seconds": 15,
+    "max_peers": 5
+  },
+  "llm": {
+    "provider": "offline",
+    "model": "google/gemma-4-31b-it:free",
+    "base_url": "https://openrouter.ai/api/v1",
+    "api_key_env": "OPENROUTER_API_KEY",
+    "temperature": 0.2,
+    "max_tokens": 800,
+    "timeout_seconds": 120,
+    "max_prompt_chars": 20000,
+    "enabled": true
+  },
+  "judges": {
+    "factuality_weight": 0.3,
+    "citation_weight": 0.25,
+    "reasoning_weight": 0.2,
+    "completeness_weight": 0.15,
+    "consistency_weight": 0.1,
+    "pass_threshold": 70.0
+  },
+  "benchmark": {
+    "tickers": ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL"],
+    "dates": ["2021-06-30", "2022-06-30", "2023-06-30", "2024-06-30"],
+    "horizons_months": [3, 6, 12],
+    "max_cases": 20
+  },
+  "ml": {
+    "auto_train": false,
+    "model_type": "logistic",
+    "horizon": "3M",
+    "artifact_path": null,
+    "notes": "Placeholder: no trained checkpoint is safe for this analysis date and data source."
+  },
+  "verification": {
+    "method": "auto",
+    "nli_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+    "nli_threshold": 0.5,
+    "sentiment_method": "auto",
+    "sentiment_model": "ProsusAI/finbert",
+    "llm_second_opinion": false,
+    "second_opinion_model": "google/gemma-4-31b-it:free",
+    "second_opinion_band": [0.2, 0.8]
+  },
+  "cors_origins": ["http://localhost:5173", "http://127.0.0.1:5173", "http://localhost:4173"],
+  "peers": {
+    "AAPL": ["MSFT", "GOOGL", "AMZN", "META", "DELL"],
+    "MSFT": ["AAPL", "GOOGL", "AMZN", "ORCL", "CRM"],
+    "NVDA": ["AMD", "AVGO", "TSM", "INTC", "QCOM"],
+    "AMD": ["NVDA", "AVGO", "INTC", "QCOM", "TSM"],
+    "AVGO": ["NVDA", "AMD", "QCOM", "TSM", "INTC"],
+    "TSM": ["NVDA", "AMD", "INTC", "AVGO", "QCOM"],
+    "INTC": ["AMD", "NVDA", "TSM", "QCOM", "AVGO"],
+    "AMZN": ["MSFT", "GOOGL", "AAPL", "WMT", "BABA"],
+    "GOOGL": ["MSFT", "META", "AMZN", "AAPL", "NFLX"],
+    "META": ["GOOGL", "SNAP", "NFLX", "MSFT", "PINS"],
+    "TSLA": ["GM", "F", "RIVN", "BYDDY", "NIO"],
+    "JPM": ["BAC", "C", "WFC", "GS", "MS"],
+    "XOM": ["CVX", "COP", "SHEL", "BP", "TTE"],
+    "WMT": ["COST", "TGT", "AMZN", "KR", "HD"],
+    "COST": ["WMT", "TGT", "AMZN", "KR", "HD"]
+  }
+}
